@@ -1,0 +1,9 @@
+[
+  { "id": 1, "day": "Lundi", "matiere": "Math" }, 
+  { "id": 2, "day": "Mardi", "matiere": "Français" },
+  { "id": 3, "day": "Mercredi", "matiere": "Anglais" },
+  { "id": 4, "day": "Jeudi", "matiere": "Histoire" },
+  { "id": 5, "day": "Vendredi", "matiere": "Sciences" },
+  { "id": 6, "day": "Samedi", "matiere": "Sport" },
+  { "id": 7, "day": "Dimanche", "matiere": "Culture Générale" }
+]

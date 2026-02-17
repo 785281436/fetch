@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "nom": "Inspiron 15",
+    "marque": "Dell",
+    "prix": 650000,
+    "disque": "512 Go SSD"
+  },
+  {
+    "id": 2,
+    "nom": "Pavilion 14",
+    "marque": "HP",
+    "prix": 720000,
+    "disque": "256 Go SSD"
+  },
+  {
+    "id": 3,
+    "nom": "ThinkPad E14",
+    "marque": "Lenovo",
+    "prix": 890000,
+    "disque": "1 To SSD"
+  },
+  {
+    "id": 4,
+    "nom": "MacBook Air 13",
+    "marque": "Apple",
+    "prix": 1200000,
+    "disque": "512 Go SSD"
+  },
+  {
+    "id": 5,
+    "nom": "Aspire 5",
+    "marque": "Acer",
+    "prix": 580000,
+    "disque": "512 Go SSD"
+  },
+  {
+    "id": 6,
+    "nom": "VivoBook 15",
+    "marque": "Asus",
+    "prix": 630000,
+    "disque": "256 Go SSD"
+  },
+  {
+    "id": 7,
+    "nom": "Surface Laptop Go",
+    "marque": "Microsoft",
+    "prix": 850000,
+    "disque": "256 Go SSD"
+  },
+  {
+    "id": 8,
+    "nom": "IdeaPad 3",
+    "marque": "Lenovo",
+    "prix": 520000,
+    "disque": "512 Go SSD"
+  },
+  {
+    "id": 9,
+    "nom": "OMEN 16",
+    "marque": "HP",
+    "prix": 1450000,
+    "disque": "1 To SSD"
+  },
+  {
+    "id": 10,
+    "nom": "ROG Strix G15",
+    "marque": "Asus",
+    "prix": 1550000,
+    "disque": "1 To SSD"
+  }
+]
