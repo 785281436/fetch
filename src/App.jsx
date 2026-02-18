@@ -1,23 +1,28 @@
 import './App.css'
 import { useEffect, useState } from 'react'
+import axios from 'axios'
 
 function App() {
   const [jour, setJour] = useState([])
   const [ordinateurs, setOrdinateurs] = useState([])
 
   useEffect(() => {
-    // Chargement des jours
-    fetch('/jour.json')
-      .then((response) => response.json())
-      .then((data) => setJour(data))
+    // Chargement des jours avec axios
+    axios
+      .get('/jour.json')
+      .then((response) => {
+        setJour(response.data)
+      })
       .catch((error) => {
         console.error('Erreur lors du chargement de jour.json :', error)
       })
 
-    // Chargement des ordinateurs
-    fetch('/ordinateurs.json')
-      .then((response) => response.json())
-      .then((data) => setOrdinateurs(data))
+    // Chargement des ordinateurs avec axios
+    axios
+      .get('/ordinateurs.json')
+      .then((response) => {
+        setOrdinateurs(response.data)
+      })
       .catch((error) => {
         console.error('Erreur lors du chargement de ordinateurs.json :', error)
       })
